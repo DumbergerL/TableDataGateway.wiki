@@ -1,0 +1,1 @@
+&copy; All Right Reserved
